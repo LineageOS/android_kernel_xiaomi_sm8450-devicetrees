@@ -177,7 +177,7 @@ qcom,mdss-dsi-display-timings {
 			];
 			mi,mdss-dsi-aod-enter-command-state = "dsi_hs_mode";
 			mi,mdss-dsi-aod-exit-command = [
-				05 00 00 00 21 00 01 38
+				05 00 00 00 00 00 01 38
 			];
 			mi,mdss-dsi-aod-exit-command-state = "dsi_hs_mode";
 			mi,mdss-dsi-doze-hbm-command = [
