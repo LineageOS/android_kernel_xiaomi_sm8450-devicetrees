@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f085c318_900d1b00",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35507
+      },
+      "writtenOn": "2026-12-30T10:53:49Z",
+      "side": 1,
+      "message": "Tested recording video and taking photos with the main rear camera.",
+      "revId": "420e7b94c2355f8d24a9b223c0a8a94b8e45d301",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
